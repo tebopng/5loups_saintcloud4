@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Récaps de match – 5LOUPS</title>
+  <meta name="description" content="Le résumé de chaque match des 5LOUPS : score, sets et joueur du match.">
+  <meta name="theme-color" content="#121212">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <div class="conteneur">
+      <a class="marque" href="index.html"><img src="images/logo-5loups.jpg" alt="" width="40" height="40"><span>5<span class="rose">LOUPS</span></span></a>
+      <input type="checkbox" id="menu-case" class="menu-case" aria-label="Ouvrir ou fermer le menu">
+      <label for="menu-case" class="menu-bouton" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></label>
+      <nav class="menu" aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="la-meute.html">La meute</a></li>
+          <li><a href="effectif.html">Effectif</a></li>
+          <li><a href="matchs.html">Matchs</a></li>
+          <li><a href="recaps.html" aria-current="page">Récaps</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="portraits.html">Portraits</a></li>
+          <li><a href="rejoindre.html">Rejoindre</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="bandeau">
+      <div class="griffes" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="conteneur">
+        <p class="surtitre">Après chaque match</p>
+        <h1><span class="rose">Récaps</span></h1>
+        <p class="intro">Le score, les sets, le joueur du match et ce qu'il fallait retenir de la soirée.</p>
+      </div>
+    </section>
+
+    <section class="section serree">
+      <div class="conteneur pile">
+        <!--
+        ===== MODÈLE DE RÉCAP À COPIER (au-dessus du premier récap) =====
+        Remplacez « bientot » par rien dans class="recap bientot", puis remplissez :
+
+        <article class="recap apparait" id="j8">
+          <div class="recap-tete">
+            <div><p class="surtitre">J8 · Lundi 14 décembre · Domicile</p><h3>5LOUPS – Clamart 4</h3></div>
+            <div class="recap-score"><span class="pastille v">V</span><strong>3-1</strong></div>
+          </div>
+          <div class="recap-corps">
+            <div class="sets"><span>25-20</span><span>22-25</span><span>25-18</span><span>25-21</span></div>
+            <p>Deux ou trois phrases sur le match : le tournant, l'ambiance, le moment fort.</p>
+            <p class="mvp">Prénom du joueur du match</p>
+            <a class="lien-fleche" href="galerie.html#j8">Les photos du match</a>
+          </div>
+        </article>
+        (pastille v = victoire, pastille d = défaite)
+        ================================================================
+        -->
+        <article class="recap bientot apparait" id="j7">
+          <div class="recap-tete">
+            <div><p class="surtitre">J7 · Lundi 7 décembre · Extérieur</p><h3>ACBB 4 – 5LOUPS</h3></div>
+            <div class="recap-score"><span class="pastille v">V</span><strong>3-1</strong></div>
+          </div>
+          <div class="recap-corps"><p>Gymnase Jacqueline Auriol, Boulogne-Billancourt. Le récap de ce match arrive bientôt.</p></div>
+        </article>
+        <article class="recap bientot apparait" id="j5">
+          <div class="recap-tete">
+            <div><p class="surtitre">J5 · Mardi 24 novembre · Domicile</p><h3>5LOUPS – Châtillon 2</h3></div>
+            <div class="recap-score"><span class="pastille v">V</span><strong>3-0</strong></div>
+          </div>
+          <div class="recap-corps"><p>Gymnase de la Fouilleuse, Saint-Cloud. Le récap de ce match arrive bientôt.</p></div>
+        </article>
+        <article class="recap bientot apparait" id="j4">
+          <div class="recap-tete">
+            <div><p class="surtitre">J4 · Mardi 17 novembre · Extérieur</p><h3>Antony 4 – 5LOUPS</h3></div>
+            <div class="recap-score"><span class="pastille d">D</span><strong>0-3</strong></div>
+          </div>
+          <div class="recap-corps"><p>Gymnase Anne Frank, Antony. Le récap de ce match arrive bientôt.</p></div>
+        </article>
+        <article class="recap bientot apparait" id="j3">
+          <div class="recap-tete">
+            <div><p class="surtitre">J3 · Mardi 10 novembre · Domicile</p><h3>5LOUPS – Châtillon 4</h3></div>
+            <div class="recap-score"><span class="pastille v">V</span><strong>3-0</strong></div>
+          </div>
+          <div class="recap-corps"><p>Gymnase de la Fouilleuse, Saint-Cloud. Le récap de ce match arrive bientôt.</p></div>
+        </article>
+        <article class="recap bientot apparait" id="j2">
+          <div class="recap-tete">
+            <div><p class="surtitre">J2 · Mercredi 4 novembre · Extérieur</p><h3>Malakoff – 5LOUPS</h3></div>
+            <div class="recap-score"><span class="pastille d">D</span><strong>0-3</strong></div>
+          </div>
+          <div class="recap-corps"><p>Gymnase Marcel Cerdan, Malakoff. Le récap de ce match arrive bientôt.</p></div>
+        </article>
+        <article class="recap bientot apparait" id="j1">
+          <div class="recap-tete">
+            <div><p class="surtitre">J1 · Mardi 13 octobre · Domicile</p><h3>5LOUPS – Fontenay 2</h3></div>
+            <div class="recap-score"><span class="pastille v">V</span><strong>3-0</strong></div>
+          </div>
+          <div class="recap-corps"><p>Gymnase de la Fouilleuse, Saint-Cloud. Le récap de ce match arrive bientôt.</p></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div>
+        <a class="marque" href="index.html"><span>5<span class="rose">LOUPS</span></span></a>
+        <p>Volley loisir compétition · Saint-Cloud Paris Stade Français<br>Matchs à domicile au gymnase de la Fouilleuse, Saint-Cloud</p>
+      </div>
+      <ul>
+        <li><a href="tel:+33619818532">+33 6 19 81 85 32</a></li>
+        <li><a href="https://www.instagram.com/5loups_/" target="_blank" rel="noopener">Instagram @5loups_</a></li>
+        <li><a href="https://www.instagram.com/saintcloudparissf/" target="_blank" rel="noopener">Instagram @saintcloudparissf</a></li>
+        <li><a href="https://www.twitch.tv/5loups" target="_blank" rel="noopener">Twitch 5loups</a></li>
+      </ul>
+      <p class="bas">© 2026 5LOUPS · <a href="contact.html#mentions">Mentions légales</a></p>
+    </div>
+  </footer>
+
+  <script src="js/site.js"></script>
+</body>
+</html>

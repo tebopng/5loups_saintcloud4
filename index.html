@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5LOUPS – Volley loisir à Saint-Cloud</title>
+  <meta name="description" content="Les 5LOUPS, équipe de volley loisir compétition du Saint-Cloud Paris Stade Français : prochain match, classement et vie de la meute.">
+  <meta name="theme-color" content="#121212">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <div class="conteneur">
+      <a class="marque" href="index.html"><img src="images/logo-5loups.jpg" alt="" width="40" height="40"><span>5<span class="rose">LOUPS</span></span></a>
+      <input type="checkbox" id="menu-case" class="menu-case" aria-label="Ouvrir ou fermer le menu">
+      <label for="menu-case" class="menu-bouton" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></label>
+      <nav class="menu" aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Accueil</a></li>
+          <li><a href="la-meute.html">La meute</a></li>
+          <li><a href="effectif.html">Effectif</a></li>
+          <li><a href="matchs.html">Matchs</a></li>
+          <li><a href="recaps.html">Récaps</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="portraits.html">Portraits</a></li>
+          <li><a href="rejoindre.html">Rejoindre</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="images/hero.jpg" alt="Le gymnase de la Fouilleuse, terrain des 5LOUPS">
+      <div class="griffes" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="conteneur">
+        <p class="surtitre">Volley loisir compétition · Saint-Cloud</p>
+        <h1>5<span class="rose">LOUPS</span></h1>
+        <p class="intro">On chasse en meute, on gagne ensemble. Venez donner de la voix avec nous au gymnase de la Fouilleuse.</p>
+        <div class="actions">
+          <a class="bouton" href="matchs.html">Calendrier des matchs</a>
+          <a class="bouton contour" href="effectif.html">Découvrir la meute</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="conteneur pile">
+        <div class="carte apparait" id="prochain-match">
+          <p class="surtitre">Prochain match · <span data-quand>…</span></p>
+          <div class="affiche">
+            <div class="camp"><img src="images/logo-5loups.jpg" alt="" width="72" height="72">5LOUPS</div>
+            <span class="vs">VS</span>
+            <div class="camp"><span class="blason" aria-hidden="true" data-blason></span><span data-adversaire>…</span></div>
+          </div>
+          <div class="compteur" data-compteur aria-live="polite"></div>
+          <p class="info-lieu"><span data-lieu></span></p>
+        </div>
+        <div class="carte apparait">
+          <p class="surtitre">Classement · après la journée <span data-journee></span></p>
+          <ol class="classement" id="classement-court"></ol>
+          <a class="lien-fleche" href="matchs.html" style="margin-top:1rem">Classement complet</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section serree">
+      <div class="conteneur">
+        <h2>La meute</h2>
+        <div class="joueurs apparait">
+          <a class="joueur" href="portraits.html#nicolas-p">
+            <div class="joueur-photo"><img src="images/joueurs/nicolas-p.jpg" onerror="this.onerror=null;this.src='images/icone-homme.svg'" alt="Nicolas P., passeur des 5LOUPS" loading="lazy" width="700" height="700"></div>
+            <span class="joueur-numero" aria-hidden="true">3</span>
+            <div class="joueur-infos">
+              <h3>Nicolas P.</h3>
+              <p>Passeur · n° 3</p>
+            </div>
+          </a>
+          <a class="joueur" href="portraits.html#quentin">
+            <div class="joueur-photo"><img src="images/joueurs/quentin.jpg" onerror="this.onerror=null;this.src='images/icone-homme.svg'" alt="Quentin, central des 5LOUPS" loading="lazy" width="700" height="700"></div>
+            <span class="joueur-numero" aria-hidden="true">1</span>
+            <div class="joueur-infos">
+              <h3>Quentin</h3>
+              <p>Central · n° 1</p>
+            </div>
+          </a>
+          <a class="joueur" href="portraits.html#guilhem">
+            <div class="joueur-photo"><img src="images/joueurs/guilhem.jpg" onerror="this.onerror=null;this.src='images/icone-homme.svg'" alt="Guilhem, pointu des 5LOUPS" loading="lazy" width="700" height="700"></div>
+            <span class="joueur-numero" aria-hidden="true">10</span>
+            <div class="joueur-infos">
+              <h3>Guilhem</h3>
+              <p>Pointu · n° 10</p>
+              <div class="etiquettes-joueur"><span class="etiquette">Capitaine</span></div>
+            </div>
+          </a>
+          <a class="joueur" href="portraits.html#octave">
+            <div class="joueur-photo"><img src="images/joueurs/octave.jpg" onerror="this.onerror=null;this.src='images/icone-homme.svg'" alt="Octave, réceptionneur-attaquant des 5LOUPS" loading="lazy" width="700" height="700"></div>
+            <span class="joueur-numero" aria-hidden="true">8</span>
+            <div class="joueur-infos">
+              <h3>Octave</h3>
+              <p>Réceptionneur-attaquant · n° 8</p>
+            </div>
+          </a>
+        </div>
+        <a class="lien-fleche" href="effectif.html" style="margin-top:1rem">Tout l'effectif</a>
+      </div>
+    </section>
+
+    <section class="section serree">
+      <div class="conteneur">
+        <h2>À venir</h2>
+        <div id="evenement-une" class="apparait"></div>
+      </div>
+    </section>
+
+    <section class="section serree">
+      <div class="conteneur">
+        <h2>Suivre la <span class="rose">meute</span></h2>
+        <div class="contacts apparait">
+          <a class="contact" href="https://www.instagram.com/5loups_/" target="_blank" rel="noopener">
+            <span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg></span>
+            <span class="txt"><strong>Instagram</strong><span>@5loups_ · calendrier, résultats et coulisses</span></span>
+          </a>
+          <a class="contact" href="https://www.instagram.com/saintcloudparissf/" target="_blank" rel="noopener">
+            <span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg></span>
+            <span class="txt"><strong>Instagram du club</strong><span>@saintcloudparissf · toute l'actu du club</span></span>
+          </a>
+          <a class="contact twitch" href="https://www.twitch.tv/5loups" target="_blank" rel="noopener">
+            <span class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h16v11l-5 5h-4l-3 3v-3H4z"/><path d="M11 8v4M16 8v4"/></svg></span>
+            <span class="txt"><strong>Twitch</strong><span>5loups · matchs en live</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div>
+        <a class="marque" href="index.html"><span>5<span class="rose">LOUPS</span></span></a>
+        <p>Volley loisir compétition · Saint-Cloud Paris Stade Français<br>Matchs à domicile au gymnase de la Fouilleuse, Saint-Cloud</p>
+      </div>
+      <ul>
+        <li><a href="tel:+33619818532">+33 6 19 81 85 32</a></li>
+        <li><a href="https://www.instagram.com/5loups_/" target="_blank" rel="noopener">Instagram @5loups_</a></li>
+        <li><a href="https://www.instagram.com/saintcloudparissf/" target="_blank" rel="noopener">Instagram @saintcloudparissf</a></li>
+        <li><a href="https://www.twitch.tv/5loups" target="_blank" rel="noopener">Twitch 5loups</a></li>
+      </ul>
+      <p class="bas">© 2026 5LOUPS · <a href="contact.html#mentions">Mentions légales</a></p>
+    </div>
+  </footer>
+
+  <script src="js/donnees.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

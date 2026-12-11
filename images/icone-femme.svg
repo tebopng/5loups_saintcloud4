@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Photo à venir">
+  <rect width="200" height="200" fill="#262626"/>
+  <path d="M100 40c-27 0-42 20-42 46 0 22-5 37-12 48 16 4 34 4 54 4s38 0 54-4c-7-11-12-26-12-48 0-26-15-46-42-46z" fill="#333333"/>
+  <circle cx="100" cy="82" r="27" fill="#3c3c3c"/>
+  <path d="M100 124c-36 0-56 24-60 76h120c-4-52-24-76-60-76z" fill="#3c3c3c"/>
+</svg>

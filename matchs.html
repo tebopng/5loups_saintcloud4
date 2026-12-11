@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matchs – 5LOUPS</title>
+  <meta name="description" content="Prochain match, entraînements, calendrier, classement et événements des 5LOUPS.">
+  <meta name="theme-color" content="#121212">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <div class="conteneur">
+      <a class="marque" href="index.html"><img src="images/logo-5loups.jpg" alt="" width="40" height="40"><span>5<span class="rose">LOUPS</span></span></a>
+      <input type="checkbox" id="menu-case" class="menu-case" aria-label="Ouvrir ou fermer le menu">
+      <label for="menu-case" class="menu-bouton" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></label>
+      <nav class="menu" aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="la-meute.html">La meute</a></li>
+          <li><a href="effectif.html">Effectif</a></li>
+          <li><a href="matchs.html" aria-current="page">Matchs</a></li>
+          <li><a href="recaps.html">Récaps</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="portraits.html">Portraits</a></li>
+          <li><a href="rejoindre.html">Rejoindre</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="bandeau">
+      <div class="griffes" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="conteneur">
+        <p class="surtitre">Saison 2026/2027</p>
+        <h1><span class="rose">Matchs</span></h1>
+        <p class="intro">Le prochain match, nos entraînements, le calendrier et le classement de la poule.</p>
+      </div>
+    </section>
+
+    <section class="section serree">
+      <div class="conteneur">
+        <div class="carte apparait" id="prochain-match">
+          <p class="surtitre">Prochain match · <span data-quand>…</span></p>
+          <div class="affiche">
+            <div class="camp"><img src="images/logo-5loups.jpg" alt="" width="72" height="72">5LOUPS</div>
+            <span class="vs">VS</span>
+            <div class="camp"><span class="blason" aria-hidden="true" data-blason></span><span data-adversaire>…</span></div>
+          </div>
+          <div class="compteur" data-compteur aria-live="polite"></div>
+          <p class="info-lieu"><span data-lieu></span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section serree" id="semaine">
+      <div class="conteneur">
+        <p class="surtitre">Où et quand</p>
+        <h2>La semaine de la meute</h2>
+        <ol class="semaine apparait">
+          <li class="jour"><span class="nom-jour">Lun.</span></li>
+          <li class="jour actif"><span class="nom-jour">Mar.</span><span class="creneau"><strong>20 h 30</strong><span>Entraînement · gymnase Verhaeren</span></span></li>
+          <li class="jour actif"><span class="nom-jour">Mer.</span><span class="creneau"><strong>20 h 00</strong><span>Entraînement · gymnase Géo André</span></span></li>
+          <li class="jour"><span class="nom-jour">Jeu.</span></li>
+          <li class="jour"><span class="nom-jour">Ven.</span></li>
+          <li class="jour actif"><span class="nom-jour">Sam.</span><span class="creneau"><strong>11 h 30</strong><span>Entraînement · gymnase Verhaeren</span></span></li>
+          <li class="jour"><span class="nom-jour">Dim.</span></li>
+        </ol>
+        <p class="doux" style="margin-top:1rem">Les matchs à domicile se jouent au gymnase de la Fouilleuse, à Saint-Cloud : dates dans le calendrier ci-dessous.</p>
+      </div>
+    </section>
+
+    <section class="section serree">
+      <div class="conteneur">
+        <div class="onglets" role="tablist" aria-label="Rubriques">
+          <button type="button" role="tab" id="tab-calendrier" aria-controls="panneau-calendrier" aria-selected="true">Calendrier</button>
+          <button type="button" role="tab" id="tab-classement" aria-controls="panneau-classement" aria-selected="false" tabindex="-1">Classement</button>
+          <button type="button" role="tab" id="tab-evenements" aria-controls="panneau-evenements" aria-selected="false" tabindex="-1">Événements</button>
+        </div>
+
+        <div class="panneau" id="panneau-calendrier" role="tabpanel" aria-labelledby="tab-calendrier">
+          <p class="surtitre">Poule <span data-poule></span> · <span id="bilan"></span></p>
+          <div id="calendrier"></div>
+        </div>
+
+        <div class="panneau" id="panneau-classement" role="tabpanel" aria-labelledby="tab-classement" hidden>
+          <p class="surtitre">Poule <span data-poule></span> · après la journée <span data-journee></span></p>
+          <ol class="classement grand" id="classement-complet"></ol>
+          <p class="doux" style="margin-top:1rem;font-size:.9rem">À égalité de points, les équipes partagent le même rang. Le départage officiel (sets, points) est publié par l'organisateur.</p>
+          <p class="surtitre" style="margin-top:2.5rem">Derniers résultats</p>
+          <ol class="resultats" id="resultats"></ol>
+          <a class="lien-fleche" href="recaps.html" style="margin-top:1rem">Lire les récaps</a>
+        </div>
+
+        <div class="panneau" id="panneau-evenements" role="tabpanel" aria-labelledby="tab-evenements" hidden>
+          <div id="evenements"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div>
+        <a class="marque" href="index.html"><span>5<span class="rose">LOUPS</span></span></a>
+        <p>Volley loisir compétition · Saint-Cloud Paris Stade Français<br>Matchs à domicile au gymnase de la Fouilleuse, Saint-Cloud</p>
+      </div>
+      <ul>
+        <li><a href="tel:+33619818532">+33 6 19 81 85 32</a></li>
+        <li><a href="https://www.instagram.com/5loups_/" target="_blank" rel="noopener">Instagram @5loups_</a></li>
+        <li><a href="https://www.instagram.com/saintcloudparissf/" target="_blank" rel="noopener">Instagram @saintcloudparissf</a></li>
+        <li><a href="https://www.twitch.tv/5loups" target="_blank" rel="noopener">Twitch 5loups</a></li>
+      </ul>
+      <p class="bas">© 2026 5LOUPS · <a href="contact.html#mentions">Mentions légales</a></p>
+    </div>
+  </footer>
+
+  <script src="js/donnees.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
