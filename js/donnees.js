@@ -67,11 +67,11 @@ const CLASSEMENT = {
 // lien et bouton sont facultatifs (laissez "" pour ne pas afficher de bouton).
 const EVENEMENTS = [
   {
-    date: "2026-12-15",
-    heure: "19:30",
-    titre: "Assemblée générale",
-    lieu: "",
-    description: "Bilan de la première partie de saison, projets de la meute et questions des membres. Toutes et tous sont les bienvenus.",
+    date: "2027-05-12",
+    heure: "9:00",
+    titre: "GreenVolley 2027",
+    lieu: "Stade Taconni, Saint Cloud",
+    description: "Tournoi de fin d'année. Volley sur pelouse. Samedi 4x4 mixte. Dimanche 3x3 masc/fem. Toutes et tous sont les bienvenus.",
     lien: "",
     bouton: ""
   },
