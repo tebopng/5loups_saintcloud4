@@ -29,7 +29,7 @@ const CALENDRIER = [
   { journee: 4,  date: "2026-11-17", heure: "20:30", adversaire: "Antony 4",           domicile: false, gymnase: "Gymnase Anne Frank", ville: "Antony", score: "0-3", note: "" },
   { journee: 5,  date: "2026-11-24", heure: "20:30", adversaire: "Châtillon 2",        domicile: true,  gymnase: "", ville: "", score: "3-0", note: "" },
   { journee: 7,  date: "2026-12-07", heure: "20:30", adversaire: "ACBB 4",             domicile: false, gymnase: "Gymnase Jacqueline Auriol", ville: "Boulogne-Billancourt", score: "3-1", note: "" },
-  { journee: 8,  date: "2026-12-14", heure: "20:30", adversaire: "Clamart 4",          domicile: true,  gymnase: "", ville: "", score: "", note: "" },
+  { journee: 8,  date: "2026-12-14", heure: "20:30", adversaire: "Clamart 4",          domicile: true,  gymnase: "Gymnase Verhaeren", ville: "", score: "1-3", note: "changement de gymnase" },
   { journee: 9,  date: "2027-01-11", heure: "20:30", adversaire: "Plessis-Robinson 4", domicile: false, gymnase: "Gymnase du Pierrier", ville: "Le Plessis-Robinson", score: "", note: "gymnase à confirmer" },
   { journee: 10, date: "2027-01-22", heure: "21:00", adversaire: "Fontenay 2",         domicile: false, gymnase: "Gymnase des Ormeaux", ville: "Fontenay-aux-Roses", score: "", note: "" },
   { journee: 11, date: "2027-01-26", heure: "20:30", adversaire: "Malakoff",           domicile: true,  gymnase: "", ville: "", score: "", note: "" },
@@ -47,15 +47,15 @@ const CALENDRIER = [
 // L'ordre n'a pas d'importance : le site trie par points.
 const CLASSEMENT = {
   poule: "Loisir Bronze B",
-  journee: 7,
+  journee: 8,
   equipes: [
-    { nom: "Malakoff", points: 15 },
+    { nom: "Malakoff", points: 18 },
     { nom: "5LOUPS", points: 12 },
-    { nom: "Clamart 4", points: 11 },
-    { nom: "Antony 4", points: 11 },
+    { nom: "Clamart 4", points: 14 },
+    { nom: "Antony 4", points: 14 },
     { nom: "ACBB 4", points: 11 },
     { nom: "Plessis-Robinson 4", points: 10 },
-    { nom: "Châtillon 2", points: 10 },
+    { nom: "Châtillon 2", points: 13 },
     { nom: "Fontenay 2", points: 1 },
     { nom: "Châtillon 4", points: 0 }
   ]
