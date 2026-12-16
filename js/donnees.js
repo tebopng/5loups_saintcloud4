@@ -66,8 +66,17 @@ const CLASSEMENT = {
 // Les événements passés disparaissent tout seuls.
 // lien et bouton sont facultatifs (laissez "" pour ne pas afficher de bouton).
 const EVENEMENTS = [
+   {
+    date: "2026-12-25",
+    heure: "9:00",
+    titre: "Joyeux Noël !",
+    lieu: "",
+    description: "Passez de bonnes fêtes avec vos proches.",
+    lien: "",
+    bouton: ""
+  },
   {
-    date: "2027-05-12",
+    date: "2027-06-12",
     heure: "9:00",
     titre: "GreenVolley 2027",
     lieu: "Stade Taconni, Saint Cloud",
